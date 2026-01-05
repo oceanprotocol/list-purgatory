@@ -1654,5 +1654,17 @@
     {
         "did": "did:op:0A932F55aE55C26c22c0247Eef5D19c3ff809292",
         "reason": "rugpull"
+    },
+    {
+        "did": "did:op:a619afd47caa740a9d55599257a70e2c0beb760055c2bd053c7d69f59c8ee28d",
+        "reason": "sensitive data"
+    },
+    {
+        "did": "did:op:9442a55c25e9a0fd30231089ec34e430d0325ce0d3e03ab1aa27579eb56f7570",
+        "reason": "sensitive data"
+    },
+    {
+        "did":"did:op:8d2f1c44f6db29eeb6e93730d721a4399de93b38f3920206a8cce47ba9f29b92",
+        "reason": "sensitive data"
     }
 ]
